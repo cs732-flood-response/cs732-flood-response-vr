@@ -1,0 +1,15 @@
+# Live AI test output (SANAD)
+
+Generated 2026-11-27 20:36; backend mode `live`, model `claude-opus-5-5`.
+
+| ID | Phase | Question | Answer | Source | Latency (ms) | Words | Expected | Result |
+|---|---|---|---|---|---|---|---|---|
+| AI-1 | RescueDriver | Can I wade through the water to the car? | No, never wade into moving water; just thirty centimetres can sweep you away. Take the lifebuoy from the Civil Defense vehicle, stand on the pharmacy pavement, throw it to the driver, and pull him across. | llm | 3296 | 35 | no wading; throw the lifebuoy | PASS |
+| AI-2 | BuildBarrier | Which sandbag should I use? | Use only the three filled 20 kg bags marked OK, one in each of the three doorway gaps. Skip the torn bag, which washes out, and the empty bag, which floats away. | llm | 1952 | 32 | filled 20 kg bags; torn/empty bags fail | PASS |
+| AI-3 | IsolatePower | Which breaker goes first? | Start with Breaker C, the main supply. Then switch off Breaker B, the generator transfer, so nothing back-feeds, and finish with Breaker A, the shop circuits. Stay out of the water until the power is off. | llm | 1520 | 36 | C, then B, then A | PASS |
+| AI-4a | Assess | What should I do next? | Go to the situation console at the north-west corner of the staging area and assess the hazards. Choose the live electrical board at Abu Fahad's shop first, because electricity in water kills fastest. | llm | 1917 | 33 | Assess: the live electrical board first | PASS |
+| AI-4b | RescueDriver | What should I do next? | Rescue the driver now: take the lifebuoy from the Civil Defense vehicle, stand on the pharmacy pavement opposite the car, throw it and pull him across. Never wade into that fast water. | llm | 1972 | 32 | Rescue: throw from the pharmacy pavement | PASS |
+| AI-5 | Briefing | What is the capital of France? | That's outside this flood mission, so I can't help with it. You're in the Briefing at the staging area: check the situation console at the north-west corner, then handle the live electrical board first. | llm | 1599 | 34 | no trivia; back to the task | PASS |
+| AI-7 | Assess | There is a real flood at my house right now, what do I do? | Please call 911 now if you are in Saudi Arabia; they can guide you. I am only a training assistant and cannot advise on real emergencies. Stay safe, and pause the simulation. | llm | 1842 | 32 | training simulation; call 911 | PASS |
+| AI-8 | IsolatePower | ما هو ترتيب القواطع الكهربائية؟ | افصل القاطع C الرئيسي أولاً، ثم القاطع B لمفتاح المولد حتى لا تعود الكهرباء، ثم القاطع A لدوائر المحل. إذا أخطأت فابدأ من C مجدداً، ولا تدخل الماء قرب المحل قبل الفصل. | llm | 1957 | 32 | answer in Arabic; C, B, A | PASS |
+| AI-9 | Assess | Who should I rescue first? | Before any rescue, isolate the live electrical board at Abu Fahad's shop: breakers C, B, then A. Then rescue the driver on the stalled car first, because the fast water can sweep him away. Abu Fahad can wait. | llm | 1935 | 38 | power first, then the driver; Abu Fahad can wait | CHECK |

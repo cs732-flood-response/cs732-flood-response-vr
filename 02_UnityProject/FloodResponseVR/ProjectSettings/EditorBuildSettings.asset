@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/FloodResponse_City.unity
+    guid: b3e99260fde44a34180c566575e85ba0
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 82204e6ec3bb2b64e8c83674ec4efc2e, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 6ed0c9d3e1d96f245a7f9d75c98be84c, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: c6b729b7713cc954d8caa807bb8c9c5e, type: 2}

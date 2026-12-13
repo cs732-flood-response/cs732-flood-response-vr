@@ -1,0 +1,37 @@
+{
+    "name": "FloodResponse.Runtime",
+    "rootNamespace": "FloodResponse",
+    "references": [
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.CoreUtils",
+        "Unity.InputSystem",
+        "Unity.XR.Management",
+        "Unity.TextMeshPro",
+        "Unity.Postprocessing.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "2.0.0",
+            "define": "XRI_PRESENT"
+        },
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "INPUTSYSTEM_PRESENT"
+        },
+        {
+            "name": "com.unity.postprocessing",
+            "expression": "3.0.0",
+            "define": "POSTPROCESSING_PRESENT"
+        }
+    ],
+    "noEngineReferences": false
+}
